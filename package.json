@@ -1,0 +1,21 @@
+{
+  "name": "railstorm",
+  "displayName": "Railstorm",
+  "description": "A Visual Studio Code color theme that combines elements of the default Sublime Text 4 application color scheme with Railscast syntax colors.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Railstorm",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Railstorm-color-theme.json"
+      }
+    ]
+  }
+}
